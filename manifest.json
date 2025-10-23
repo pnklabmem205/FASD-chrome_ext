@@ -1,0 +1,63 @@
+{
+    "manifest_version": 3,
+    "name": "상품 조사 기록기",
+    "version": "1.2",
+    "description": "상품 URL, 정보, 스크린샷 기록 및 관리 도구",
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": {
+        "128": "icons/icon128.png"
+      }
+    },
+    "permissions": [
+      "tabs",
+      "storage",
+      "activeTab",
+      "scripting",
+      "notifications",
+      "downloads",
+      "desktopCapture"
+    ],
+    "host_permissions": [
+      "http://*/*",
+      "https://*/*"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "web_accessible_resources": [{
+      "resources": ["view.html"],
+      "matches": ["<all_urls>"]
+    }],
+    "commands": {
+      "open-popup": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+X",
+          "mac": "Command+Shift+X"
+        },
+        "description": "팝업 열기"
+      },
+      "quick-export": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+F",
+          "mac": "Command+Shift+F"
+        },
+        "description": "바로 내보내기"
+      },
+      "quick-save": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+S",
+          "mac": "Command+Shift+S"
+        },
+        "description": "바로 저장"
+      },
+      "open-view": {
+        "suggested_key": {
+          "default": "Ctrl+Shift+Z",
+          "mac": "Command+Shift+Z"
+        },
+        "description": "목록 보기"
+      }
+    }
+}
+  

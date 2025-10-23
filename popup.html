@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>상품 조사 기록기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>상품 기록</h1>
+
+  <div class="input-group">
+    <label>사이트 URL</label>
+    <input type="text" id="url">
+  </div>
+
+  <div class="input-group">
+    <label>상품명</label>
+    <input type="text" id="name" placeholder="상품명을 입력하세요">
+  </div>
+
+  <div class="input-group">
+    <label>업체 연락처</label>
+    <input type="text" id="contact" placeholder="연락처를 입력하세요">
+  </div>
+
+  <div class="input-group">
+    <label>가격</label>
+    <input type="text" id="price" placeholder="가격을 입력하세요">
+  </div>
+  
+  <div class="input-group">
+    <label>기타 메모</label>
+    <textarea id="memo" placeholder="간단한 사양이나 메모를 입력하세요"></textarea>
+  </div>
+
+  <div class="input-group">
+    <label>태그 (쉼표로 구분)</label>
+    <input type="text" id="tags" placeholder="예: ipad,air,5세대">
+  </div>
+
+  <div class="input-group">
+    <label>스크린샷</label>
+    <img id="screenshotPreview" style="width:100%; margin-bottom:10px;">
+  </div>
+
+  <div class="button-group">
+    <button id="saveBtn" class="primary">저장</button>
+    <button id="exportBtn">내보내기</button>
+    <button id="viewBtn">목록 보기</button>
+  </div>
+
+  <div class="shortcuts-info">
+    <h3>단축키</h3>
+    <div class="shortcut-item">
+      <kbd>Ctrl+Shift+X</kbd>
+      <span>팝업 열기</span>
+    </div>
+    <div class="shortcut-item">
+      <kbd>Ctrl+Shift+S</kbd>
+      <span>바로 저장</span>
+    </div>
+    <div class="shortcut-item">
+      <kbd>Ctrl+Shift+F</kbd>
+      <span>바로 내보내기</span>
+    </div>
+    <div class="shortcut-item">
+      <kbd>Ctrl+Shift+Z</kbd>
+      <span>목록 보기</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
